@@ -5,7 +5,7 @@
     "node-cron": "^3.0.2",
     "node-localstorage": "^3.0.5",
     "sequelize": "^6.26.0",
-    "sqlite3": "^5.1.2"
+    "sqlite3": "^6.0.1"
   },
   "name": "isabellebot",
   "description": "A Discord bot that runs on Discord.js made for a specific server.",
